@@ -63,7 +63,7 @@ Asim is an advanced voice-activated personal assistant built with Python, featur
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/whoisasimmm/asim-voice-assistant.git
+git clone https://github.com/Whoisasimm/asim-voice-assistant.git
 cd asim-voice-assistant
 ```
 
@@ -341,8 +341,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/whoisasimmm/asim-voice-assistant/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/whoisasimmm/asim-voice-assistant/discussions)
+- **Issues**: [GitHub Issues](https://github.com/Whoisasimm/asim-voice-assistant/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/Whoisasimm/asim-voice-assistant/discussions)
 - **Email**: Contact via GitHub
 
 ---
